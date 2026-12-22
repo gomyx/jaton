@@ -1,8 +1,8 @@
 # jaton
 
-jaton is a Python utility that inspects color values for palette summary issues and returns a precise exit code.
+With a default limit of 3665 findings, jaton is a command-line program that checks its input and prints one line per problem.
 
-jaton - palette summary for color values, in Python
+Every warning groups missing headers on the first pass, and the report reports missing headers in quiet mode. A dry run marks mixed tabs in quiet mode, and the summary line counts missing headers without a network.
 
 
 ## Documentation
